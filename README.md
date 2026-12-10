@@ -2,19 +2,13 @@
 
 ### A passionate technical leader, data & software engineer, and travel enthusiast originally from Colorado
 
-💻 I am currently the Lead Senior Data Engineer at [Mutually Human](https://www.mutuallyhuman.com/).
+💻 I am currently a Data Engineering Manager at [Mutually Human](https://www.mutuallyhuman.com/).
 
 🎓 I graduated from [Marquette University](https://www.marquette.edu/) in May 2021 with a B.S. in Computer Science and a B.S. in Data Science.
 
 🎓 I also graduated from [Indiana University-Bloomington](https://www.indiana.edu/) in May 2023 with my M.S. in Computer Science. During my time there, I focused on AI and Computer Vision.
 
-⭐ I'm a certified [Microsoft Fabric Data Engineer Associate](https://learn.microsoft.com/en-us/users/bradcooley-1361/credentials/7d4b8df46e87d02c).
-
 📝 I previously collaborated with the [University of California, Davis](https://www.ucdavis.edu/) on a computer vision model dealing with chicken species detection. Our paper is currently pending publication.
-
-🔭 In my free time, I'm building some personal apps with Swift and SwiftUI as well as React Native.
-
-🌱 I’m currently deepening my knowledge on [Microsoft Fabric](https://fabric.microsoft.com/), [the VIPER Architecture Pattern](https://www.objc.io/issues/13-architecture/viper/), and [Terraform](https://developer.hashicorp.com/terraform).
 
 📫 [Email](mailto:brad@cooley.email) is the best way to reach me.
 
@@ -26,9 +20,9 @@
 ### Connect with me:
 
 <p align="left">
-	<a href="https://cooley.dev"><img src="https://img.shields.io/badge/portfolio-CE3DF3?style=for-the-badge&logoColor=white" /></a>
+	<a href="https://brad.cooley.dev"><img src="https://img.shields.io/badge/portfolio-CE3DF3?style=for-the-badge&logoColor=white" /></a>
 	<a href="https://www.linkedin.com/in/bradcooley/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" /></a>
-	<a href="mailto:brad@cooleyweb.org"><img src="https://img.shields.io/badge/email-D14836?style=for-the-badge&logoColor=white" /></a>
+	<a href="mailto:brad@cooley.email"><img src="https://img.shields.io/badge/email-D14836?style=for-the-badge&logoColor=white" /></a>
 </p>
 
 ### Languages:
